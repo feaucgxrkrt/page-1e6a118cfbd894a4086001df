@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7048daf3f0881ff4b0561cb5",
+  "owner": "feaucgxrkrt",
+  "repo": "page-1e6a118cfbd894a4086001df",
+  "title": "FUTURE",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1e6a118cfbd894a4086001df",
+      "a": "FUTURE",
+      "b": "稳定全球clash加速器",
+      "entity": "FUTURE",
+      "brand": "FUTURE",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "41643b0185888e5eef5a44d3d372880d3a83dba686b96482ca5799e13741934c",
+      "content": {
+        "primary_entity": "FUTURE",
+        "keyword1": "FUTURE",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据你的设备类型选择客户端，Windows、macOS、Android、iOS 与路由器各有对应配置方式。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐并完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置你的加速器",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比展开说明。基础版每月 ¥15，含 100GB 流量并支持 3 台设备；旗舰版每月 ¥35，含 300GB 流量、5 台设备与 IPLC 专线游戏优化；团队版每月 ¥85，含 1000GB 流量与 20 台设备。按年付分别为 ¥150/年、¥350/年、¥850/年。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路类型三个角度比较套餐，找到适合日常使用的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，带 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，提供 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选",
+          "AI_FEATURE_TITLE_2": "按线路类型选",
+          "AI_FEATURE_TITLE_3": "按团队规模选",
+          "AI_GUIDE_INTRO": "从确定套餐到完成订阅配置，步骤清晰，按客户端文档操作即可。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "FUTURE 提供面向海外访问的加速服务，包含基础版、旗舰版与团队版三档套餐，覆盖不同流量与设备数量需求。可在电脑、手机及路由器上按客户端文档配置订阅，适合日常浏览、流媒体与游戏加速场景。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备灵活使用",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 游戏优化",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数量与线路类型上有区别，可按使用人数与月均流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认日常使用人数与月均流量，在基础版、旗舰版和团队版之间做选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与线路类型，确认是否满足流媒体或游戏加速需求。",
+          "AI_STEP_TEXT_3": "参照对应客户端的配置文档导入订阅，完成设置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "FUTURE 加速服务",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备，可按设备数量与流量需求选择。",
+          "AI_FAQ_ANSWER_2": "可以。在订阅或客户端设置中切换节点，旗舰版全节点支持原生流媒体解锁，团队版提供 VIP 专属高带宽节点，建议按实际用途选择线路。",
+          "AI_FAQ_ANSWER_3": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。如需更多设备，可升级到更高档位，团队版还支持企业定制路由。",
+          "AI_FAQ_ANSWER_4": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。月付则分别为 ¥15、¥35 和 ¥85，可按使用周期灵活选择。",
+          "AI_FAQ_ANSWER_5": "在客户端中删除旧订阅，填入新的订阅地址并更新节点列表即可。更换套餐后订阅地址不变，节点权限会随套餐自动调整。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "使用中能切换节点吗？",
+          "AI_FAQ_QUESTION_3": "一个订阅可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_4": "月付和年付价格怎么算？",
+          "AI_FAQ_QUESTION_5": "更换套餐后需要重新导入订阅吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ackfw.cn",
+    "host": "ackfw.cn"
+  },
+  "file_hashes": {
+    "index.html": "702eba3f80f3e805cdc66091d60e4e2229ebfc890bbf87bb671244f89748b46f",
+    "sitemap.xml": "5bb0086806270d5bbd2dd5e7cd1bd75b8f3e309b38d72ddb9757bb4377343211",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b0a7c670964437e9b80b783e3feb2a4591e3b77d95f3376dad2167cf0b90f50a",
+    "robots.txt": "c551c111d9e86bfe723439646cb835581a2f1894f23beab95c07ab2aa2ffb611",
+    "85b7de362867aec46a619d0acd276e44.txt": "7a691e6d9fdf5abba0f9285f0cadeb265ac7ece93663f3718d5f0f62d054b284"
+  },
+  "revision": "a652ebe66e243af82a2c4e19910695f1666df9131f0cb8e1530431389f7a4d09"
+}
